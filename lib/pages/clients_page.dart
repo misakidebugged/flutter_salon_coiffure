@@ -88,7 +88,7 @@ class _ClientsPageState extends State<ClientsPage> {
                 keyboardType:
                     const TextInputType.numberWithOptions(decimal: true),
                 decoration: const InputDecoration(
-                    labelText: 'Total dépensé (DA)'),
+                    labelText: 'Total dépensé (FRANCS)'),
               ),
             ],
           ),
@@ -283,7 +283,7 @@ class _ClientsPageState extends State<ClientsPage> {
                         subtitle: Text(
                           '${c.telephone.isNotEmpty ? c.telephone : "—"} • '
                           '${c.pointsFidelite} pts • '
-                          '${c.totalDepense.toStringAsFixed(0)} DA',
+                          '${c.totalDepense.toStringAsFixed(0)} FRANCS',
                         ),
                         trailing: PopupMenuButton<String>(
                           onSelected: (v) {

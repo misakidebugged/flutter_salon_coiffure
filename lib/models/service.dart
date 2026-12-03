@@ -33,5 +33,5 @@ class Service {
         'duree_min': dureeMin,
       };
 
-  String get prixLabel => '${prix.toStringAsFixed(0)} DA';
+  String get prixLabel => '${prix.toStringAsFixed(0)} FRANCS';
 }

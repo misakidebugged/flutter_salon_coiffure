@@ -62,7 +62,7 @@ class PdfService {
               children: [
                 pw.Text('Chiffre d\'affaires (mois)',
                     style: pw.TextStyle(fontWeight: pw.FontWeight.bold)),
-                pw.Text('${stats.revenueMonth.toStringAsFixed(0)} DA',
+                pw.Text('${stats.revenueMonth.toStringAsFixed(0)} FRANCS',
                     style: pw.TextStyle(
                         fontSize: 14, fontWeight: pw.FontWeight.bold)),
               ],

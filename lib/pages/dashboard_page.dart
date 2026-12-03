@@ -140,7 +140,7 @@ class _DashboardPageState extends State<DashboardPage> {
                             ),
                             const SizedBox(height: 4),
                             Text(
-                              '${stats.revenueMonth.toStringAsFixed(0)} DA',
+                              '${stats.revenueMonth.toStringAsFixed(0)} FRANCS',
                               style: const TextStyle(
                                   color: Colors.white,
                                   fontSize: 24,

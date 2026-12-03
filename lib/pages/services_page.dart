@@ -65,7 +65,7 @@ class _ServicesPageState extends State<ServicesPage> {
                 controller: prixCtrl,
                 keyboardType:
                     const TextInputType.numberWithOptions(decimal: true),
-                decoration: const InputDecoration(labelText: 'Prix (DA)'),
+                decoration: const InputDecoration(labelText: 'Prix (FRANCS)'),
               ),
               const SizedBox(height: 12),
               TextField(
