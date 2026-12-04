@@ -224,6 +224,7 @@ flutter run
 - Filtrage par statut (planifié / terminé / annulé)
 - Changement rapide de statut depuis la liste
 
+
 ### Services & Coiffeurs
 - CRUD complet
 - Recherche côté client (services) ou côté serveur (clients)
