@@ -256,7 +256,7 @@ flutter run
 - Une **API REST** cohérente, avec un contrat de données strict
 - Une **base de données** normalisée avec intégrité référentielle
 - Une **sécurité** de base appliquée partout (hashage, requêtes préparées, tokens)
-- Une **expérience utilisateur** soignée : filtres, badges, export PDF
+- Une **expérience utilisateur** soignée : filtre, badges, export PDF
 
 ---
 
