@@ -43,7 +43,7 @@ Trois rôles utilisateurs sont gérés : **administrateur**, **coiffeur**, **cli
 
 ## 📂 Structure du projet
 
-### Backend (`salon_api/`)
+### Backend Avec le [Salon API](https://github.com/misakidebugged/flutter_salon_coiffure_api)
 
 | Fichier | Rôle |
 |---|---|
@@ -101,6 +101,7 @@ lib/
 
 ## 🔌 API REST — Endpoints
 
+En utilisant cette [API](https://github.com/misakidebugged/flutter_salon_coiffure_api),
 Toutes les réponses sont en **JSON**. Les routes protégées attendent l'en-tête `Authorization: Bearer <token>`.
 
 ### Authentification (`auth.php`)
